@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Python Basics",
+    "description": "Learn Python fundamentals",
+    "target_date": "2025-12-31",
+    "status": "In Progress",
+    "created_at": "2026-07-17T02:01:09.483687Z"
+  },
+  {
+    "id": 2,
+    "name": "PNL",
+    "description": "Procesamiento natural del lenguaje",
+    "target_date": "2026-07-05",
+    "status": "Completed",
+    "created_at": "2026-07-17T02:36:11.933421Z"
+  }
+]
